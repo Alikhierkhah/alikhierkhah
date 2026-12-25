@@ -44,7 +44,7 @@
 ### 📫 راه‌های ارتباطی
 
 - LinkedIn: [Ali Kheirkhah](https://www.linkedin.com/in/ali-kheirkhah-30b2999b)
-- Telegram: [En.ali1](https://t.me/En.ali1)
+- Telegram: [En.ali1](https://t.me/En_ali1)
 - Email: alikhierkhah@gmail.com
 - GitHub: [alikhierkhah](https://github.com/alikhierkhah)
 
