@@ -1,16 +1,55 @@
-## Hi there 👋
+### سلام، من علی خیرخواه هستم 👋
 
-<!--
-**Alikhierkhah/alikhierkhah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 **Business Intelligence Developer** با بیش از ۲۰ سال سابقه در صنعت کاشی و سرامیک  
+📍 شرکت کاشی پارس (Parstile)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔷 خلاصه حرفه‌ای
+
+بیش از ۲۰ سال در رده‌های مختلف شرکت کاشی پارس فعالیت داشته‌ام .
+طی ۲ سال اخیر وارد حوزه هوش تجاری شده‌ام و در حال توسعه داشبوردها و گزارش‌های مدیریتی با تمرکز بر بهبود تصمیم‌گیری در فرآیندهای تولید کاشی پرسلانی و دیواری هستم.
+
+ترکیب تجربه عملی عمیق در تولید + مهارت‌های BI، به من کمک می‌کند داشبوردهایی بسازم که واقعاً برای مدیران عامل , فروش , تولید و کنترل کیفیت کاربردی باشند.
+
+---
+
+### 🛠️ مهارت‌های فنی
+
+**هوش تجاری و داده:**
+- Power BI (Data Modeling, DAX, Power Query, Dashboard Design)
+- SQL Server (T-SQL, Views, Stored Procedures)
+- SSIS (ETL Development)
+- SSAS (Tabular Models)
+- SSRS (Paginated Reports)
+
+**دانش صنعتی:**
+- فرآیند تولید کاشی پرسلانی و دیواری
+- کنترل فرآیند و بهبود مستمر
+- نگهداری و تعمیرات پیشگیرانه (TPM)
+- آشنایی با نرم‌افزارهای Minitab و Catia
+
+---
+
+### 🔭 فعالیت فعلی
+- طراحی و توسعه داشبوردهای مدیریتی مرتبط با تولید و کنترل کیفیت در شرکت کاشی پارس
+- مدل‌سازی داده و بهینه‌سازی گزارش‌های تحلیلی
+
+### 🌱 در حال یادگیری و توسعه
+- تکنیک‌های پیشرفته DAX و بهینه‌سازی مدل‌های Power BI
+- Version Control و کار تیمی با GitHub در پروژه‌های BI
+
+---
+
+### 📫 راه‌های ارتباطی
+
+- LinkedIn: [Ali Kheirkhah](https://www.linkedin.com/in/ali-kheirkhah-30b2999b)
+- Telegram: [En.ali1](https://t.me/En.ali1)
+- Email: alikhierkhah@gmail.com
+- GitHub: [alikhierkhah](https://github.com/alikhierkhah)
+
+---
+
+⭐ اگر پروژه‌ها یا تجربیات من برات جالب بود، خوشحال می‌شم ارتباط برقرار کنی.
+
+
