@@ -63,10 +63,7 @@ My industrial background helps me understand the operational context behind the 
 
 تجربه صنعتی به من کمک می‌کند داده‌ها را در بستر واقعی فرآیندهای سازمان تحلیل کنم. از نگاه من، راهکار هوش تجاری زمانی ارزشمند است که با نیازهای واقعی کسب‌وکار هماهنگ باشد و به تصمیم‌گیری آگاهانه‌تر مدیران کمک کند.
 
-## 📊 Featured Projects | پروژه‌های منتخب
-
-
-## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
+نمونه‌کارهای هوش تجاری
 
 
 ## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
