@@ -68,36 +68,39 @@ My industrial background helps me understand the operational context behind the 
 
 ## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
 
+
+## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
+
 <p align="center">
-  <em>Selected Business Intelligence Dashboards & Analytical Solutions</em>
+  <em>Business Intelligence Dashboards & Analytical Solutions</em>
   <br/>
-  مجموعه‌ای از داشبوردها و راهکارهای تحلیلی هوش تجاری
+  مجموعه داشبوردها و راهکارهای تحلیلی هوش تجاری
 </p>
 
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/NAVYPANEL.png" width="100%" alt="Navy Panel"/>
+<img src="./assets/projects/NAVY%20PANEL.png" width="100%" alt="Navy Panel"/>
 <h3>🎯 Navy Panel</h3>
-<p>داشبورد تحلیلی و مدیریتی</p>
+<p>داشبورد تحلیلی مدیریتی</p>
 </td>
 <td width="50%" align="center">
-<img src="./assets/projects/EXECUTEVIEW.png" width="100%" alt="Executive View"/>
-<h3>📊 Executive View</h3>
-<p>نمای مدیریتی و گزارش‌های اجرایی</p>
+<img src="./assets/projects/EXECUTE%20VIEW.png" width="100%" alt="Execute View"/>
+<h3>📊 Execute View</h3>
+<p>نمای اجرایی و گزارش‌های مدیریتی</p>
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/BASKETVALUE.png" width="100%" alt="Basket Value"/>
+<img src="./assets/projects/BASKET%20VALUE.png" width="100%" alt="Basket Value"/>
 <h3>💰 Basket Value</h3>
 <p>تحلیل ارزش سبد خرید</p>
 </td>
 <td width="50%" align="center">
 <img src="./assets/projects/WAREHOUSE.png" width="100%" alt="Warehouse"/>
-<h3>🏭 Warehouse Analytics</h3>
-<p>تحلیل و پایش انبار</p>
+<h3>🏭 Warehouse</h3>
+<p>تحلیل و مدیریت انبار</p>
 </td>
 </tr>
 
@@ -105,16 +108,28 @@ My industrial background helps me understand the operational context behind the 
 <td width="50%" align="center">
 <img src="./assets/projects/STRATEGY.png" width="100%" alt="Strategy"/>
 <h3>📈 Strategy</h3>
-<p>تحلیل استراتژیک و تصمیم‌گیری</p>
+<p>تحلیل استراتژیک</p>
 </td>
+<td width="50%" align="center">
+<img src="./assets/projects/KPI.png" width="100%" alt="KPI"/>
+<h3>🎯 KPI Dashboard</h3>
+<p>شاخص‌های کلیدی عملکرد</p>
+</td>
+</tr>
+
+<tr>
 <td width="50%" align="center">
 <img src="./assets/projects/CONCLUSION.png" width="100%" alt="Conclusion"/>
 <h3>💡 Conclusion</h3>
 <p>جمع‌بندی و بینش‌های تحلیلی</p>
 </td>
+<td width="50%" align="center">
+<strong>Business Intelligence</strong>
+<p>Turning Data into Better Decisions</p>
+</td>
 </tr>
 </table>
-یکپارچه‌سازی و پردازش داده
+
 
 ## 🌱 Continuous Learning | یادگیری مستمر
 
