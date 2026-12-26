@@ -65,14 +65,56 @@ My industrial background helps me understand the operational context behind the 
 
 ## 📊 Featured Projects | پروژه‌های منتخب
 
-This portfolio section will showcase practical work as projects are published.  
-این بخش با انتشار پروژه‌ها و نمونه‌کارهای عملی تکمیل خواهد شد.
 
-- Executive & Management Dashboards · داشبوردهای مدیریتی
-- Manufacturing Analytics · تحلیل داده‌های تولید
-- Sales Performance Analysis · تحلیل عملکرد فروش
-- SQL Server Solutions · راهکارهای SQL Server
-- ETL & Data Integration · یکپارچه‌سازی و پردازش داده
+## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
+
+<p align="center">
+  <em>Selected Business Intelligence Dashboards & Analytical Solutions</em>
+  <br/>
+  مجموعه‌ای از داشبوردها و راهکارهای تحلیلی هوش تجاری
+</p>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="./assets/projects/NAVYPANEL.png" width="100%" alt="Navy Panel"/>
+<h3>🎯 Navy Panel</h3>
+<p>داشبورد تحلیلی و مدیریتی</p>
+</td>
+<td width="50%" align="center">
+<img src="./assets/projects/EXECUTEVIEW.png" width="100%" alt="Executive View"/>
+<h3>📊 Executive View</h3>
+<p>نمای مدیریتی و گزارش‌های اجرایی</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+<img src="./assets/projects/BASKETVALUE.png" width="100%" alt="Basket Value"/>
+<h3>💰 Basket Value</h3>
+<p>تحلیل ارزش سبد خرید</p>
+</td>
+<td width="50%" align="center">
+<img src="./assets/projects/WAREHOUSE.png" width="100%" alt="Warehouse"/>
+<h3>🏭 Warehouse Analytics</h3>
+<p>تحلیل و پایش انبار</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+<img src="./assets/projects/STRATEGY.png" width="100%" alt="Strategy"/>
+<h3>📈 Strategy</h3>
+<p>تحلیل استراتژیک و تصمیم‌گیری</p>
+</td>
+<td width="50%" align="center">
+<img src="./assets/projects/CONCLUSION.png" width="100%" alt="Conclusion"/>
+<h3>💡 Conclusion</h3>
+<p>جمع‌بندی و بینش‌های تحلیلی</p>
+</td>
+</tr>
+</table>
+یکپارچه‌سازی و پردازش داده
 
 ## 🌱 Continuous Learning | یادگیری مستمر
 
