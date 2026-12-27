@@ -77,6 +77,32 @@ My industrial background helps me understand the operational context behind the 
 <table>
 <tr>
 <td width="50%" align="center">
+<img src="./assets/projects/EXECUTIVE.png" width="100%" alt="Executive Overview"/>
+<h3>🎯 Executive Overview</h3>
+<p>نمای مدیریتی تولید · فروش · موجودی</p>
+</td>
+<td width="50%" align="center">
+<img src="./assets/projects/PRODUCTION_SALES.png" width="100%" alt="Production & Sales"/>
+<h3>📈 Production & Sales</h3>
+<p>داشبورد تولید و فروش با تحلیل روند ماهانه</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+<img src="./assets/projects/INVENTORY.png" width="100%" alt="Inventory Dashboard"/>
+<h3>🏭 Inventory Dashboard</h3>
+<p>داشبورد موجودی انبار · KPI · توزیع درجه</p>
+</td>
+<td width="50%" align="center">
+<img src="./assets/projects/WAREHOUSE_MOVEMENT.png" width="100%" alt="Warehouse Movement"/>
+<h3>🔄 Warehouse Movement</h3>
+<p>تحلیل گردش و جریان موجودی انبار</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
 <img src="./assets/projects/NAVY%20PANEL.png" width="100%" alt="Navy Panel"/>
 <h3>🎯 Navy Panel</h3>
 <p>داشبورد تحلیلی مدیریتی</p>
@@ -95,34 +121,9 @@ My industrial background helps me understand the operational context behind the 
 <p>تحلیل ارزش سبد خرید</p>
 </td>
 <td width="50%" align="center">
-<img src="./assets/projects/WAREHOUSE.png" width="100%" alt="Warehouse"/>
-<h3>🏭 Warehouse</h3>
-<p>تحلیل و مدیریت انبار</p>
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-<img src="./assets/projects/STRATEGY.png" width="100%" alt="Strategy"/>
-<h3>📈 Strategy</h3>
-<p>تحلیل استراتژیک</p>
-</td>
-<td width="50%" align="center">
 <img src="./assets/projects/KPI.png" width="100%" alt="KPI"/>
 <h3>🎯 KPI Dashboard</h3>
 <p>شاخص‌های کلیدی عملکرد</p>
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-<img src="./assets/projects/CONCLUSION.png" width="100%" alt="Conclusion"/>
-<h3>💡 Conclusion</h3>
-<p>جمع‌بندی و بینش‌های تحلیلی</p>
-</td>
-<td width="50%" align="center">
-<strong>Business Intelligence</strong>
-<p>Turning Data into Better Decisions</p>
 </td>
 </tr>
 </table>
