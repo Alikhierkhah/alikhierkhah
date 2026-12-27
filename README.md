@@ -73,37 +73,37 @@ My industrial background helps me understand the operational context behind the 
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/EXECUTIVE.png" width="100%" alt="Executive Overview"/>
+<img src="./assets/projects/eye-catching-power-bi-executive-3.jpg" width="100%" alt="Executive Overview"/>
 <br/><strong>🎯 Executive Overview</strong><br/>نمای مدیریتی تولید · فروش · موجودی
 </td>
 <td width="50%" align="center">
-<img src="./assets/projects/PRODUCTION_SALES.png" width="100%" alt="Production & Sales"/>
+<img src="./assets/projects/professional-power-bi-dashboard-2.jpg" width="100%" alt="Production & Sales"/>
 <br/><strong>📈 Production & Sales</strong><br/>داشبورد تولید و فروش با تحلیل روند ماهانه
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/INVENTORY.png" width="100%" alt="Inventory Dashboard"/>
+<img src="./assets/projects/professional-power-bi-dashboard-1.jpg" width="100%" alt="Inventory Dashboard"/>
 <br/><strong>🏭 Inventory Dashboard</strong><br/>داشبورد موجودی انبار · KPI · توزیع درجه
 </td>
 <td width="50%" align="center">
-<img src="./assets/projects/WAREHOUSE_MOVEMENT.png" width="100%" alt="Warehouse Movement"/>
+<img src="./assets/projects/clean-power-bi-warehouse-4.jpg" width="100%" alt="Warehouse Movement"/>
 <br/><strong>🔄 Warehouse Movement</strong><br/>تحلیل گردش و جریان موجودی انبار
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/NAVY_PANEL.png" width="100%" alt="Navy Panel"/>
+<img src="./assets/projects/NAVY%20PANEL.png" width="100%" alt="Navy Panel"/>
 <br/><strong>🎯 Navy Panel</strong><br/>داشبورد تحلیلی مدیریتی
 </td>
 <td width="50%" align="center">
-<img src="./assets/projects/EXECUTE_VIEW.png" width="100%" alt="Execute View"/>
+<img src="./assets/projects/EXECUTE%20VIEW.png" width="100%" alt="Execute View"/>
 <br/><strong>📊 Execute View</strong><br/>نمای اجرایی و گزارش‌های مدیریتی
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/BASKET_VALUE.png" width="100%" alt="Basket Value"/>
+<img src="./assets/projects/BASKET%20VALUE.png" width="100%" alt="Basket Value"/>
 <br/><strong>💰 Basket Value</strong><br/>تحلیل ارزش سبد خرید
 </td>
 <td width="50%" align="center">
@@ -131,7 +131,6 @@ My industrial background helps me understand the operational context behind the 
 </td>
 </tr>
 </table>
-
 
 
 ## 🌱 Continuous Learning | یادگیری مستمر
