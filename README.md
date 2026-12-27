@@ -63,14 +63,10 @@ My industrial background helps me understand the operational context behind the 
 
 تجربه صنعتی به من کمک می‌کند داده‌ها را در بستر واقعی فرآیندهای سازمان تحلیل کنم. از نگاه من، راهکار هوش تجاری زمانی ارزشمند است که با نیازهای واقعی کسب‌وکار هماهنگ باشد و به تصمیم‌گیری آگاهانه‌تر مدیران کمک کند.
 
-نمونه‌کارهای هوش تجاری
-
-
 ## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
 
 <p align="center">
-  <em>Business Intelligence Dashboards & Analytical Solutions</em>
-  <br/>
+  <em>Business Intelligence Dashboards & Analytical Solutions</em><br/>
   مجموعه داشبوردها و راهکارهای تحلیلی هوش تجاری
 </p>
 
@@ -78,55 +74,64 @@ My industrial background helps me understand the operational context behind the 
 <tr>
 <td width="50%" align="center">
 <img src="./assets/projects/EXECUTIVE.png" width="100%" alt="Executive Overview"/>
-<h3>🎯 Executive Overview</h3>
-<p>نمای مدیریتی تولید · فروش · موجودی</p>
+<br/><strong>🎯 Executive Overview</strong><br/>نمای مدیریتی تولید · فروش · موجودی
 </td>
 <td width="50%" align="center">
 <img src="./assets/projects/PRODUCTION_SALES.png" width="100%" alt="Production & Sales"/>
-<h3>📈 Production & Sales</h3>
-<p>داشبورد تولید و فروش با تحلیل روند ماهانه</p>
+<br/><strong>📈 Production & Sales</strong><br/>داشبورد تولید و فروش با تحلیل روند ماهانه
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
 <img src="./assets/projects/INVENTORY.png" width="100%" alt="Inventory Dashboard"/>
-<h3>🏭 Inventory Dashboard</h3>
-<p>داشبورد موجودی انبار · KPI · توزیع درجه</p>
+<br/><strong>🏭 Inventory Dashboard</strong><br/>داشبورد موجودی انبار · KPI · توزیع درجه
 </td>
 <td width="50%" align="center">
 <img src="./assets/projects/WAREHOUSE_MOVEMENT.png" width="100%" alt="Warehouse Movement"/>
-<h3>🔄 Warehouse Movement</h3>
-<p>تحلیل گردش و جریان موجودی انبار</p>
+<br/><strong>🔄 Warehouse Movement</strong><br/>تحلیل گردش و جریان موجودی انبار
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/NAVY%20PANEL.png" width="100%" alt="Navy Panel"/>
-<h3>🎯 Navy Panel</h3>
-<p>داشبورد تحلیلی مدیریتی</p>
+<img src="./assets/projects/NAVY_PANEL.png" width="100%" alt="Navy Panel"/>
+<br/><strong>🎯 Navy Panel</strong><br/>داشبورد تحلیلی مدیریتی
 </td>
 <td width="50%" align="center">
-<img src="./assets/projects/EXECUTE%20VIEW.png" width="100%" alt="Execute View"/>
-<h3>📊 Execute View</h3>
-<p>نمای اجرایی و گزارش‌های مدیریتی</p>
+<img src="./assets/projects/EXECUTE_VIEW.png" width="100%" alt="Execute View"/>
+<br/><strong>📊 Execute View</strong><br/>نمای اجرایی و گزارش‌های مدیریتی
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
-<img src="./assets/projects/BASKET%20VALUE.png" width="100%" alt="Basket Value"/>
-<h3>💰 Basket Value</h3>
-<p>تحلیل ارزش سبد خرید</p>
+<img src="./assets/projects/BASKET_VALUE.png" width="100%" alt="Basket Value"/>
+<br/><strong>💰 Basket Value</strong><br/>تحلیل ارزش سبد خرید
+</td>
+<td width="50%" align="center">
+<img src="./assets/projects/WAREHOUSE.png" width="100%" alt="Warehouse"/>
+<br/><strong>🏭 Warehouse / Stock On Hand</strong><br/>تحلیل و مدیریت انبار
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="./assets/projects/STRATEGY.png" width="100%" alt="Strategy"/>
+<br/><strong>📈 Strategy Plan</strong><br/>تحلیل استراتژیک
 </td>
 <td width="50%" align="center">
 <img src="./assets/projects/KPI.png" width="100%" alt="KPI"/>
-<h3>🎯 KPI Dashboard</h3>
-<p>شاخص‌های کلیدی عملکرد</p>
+<br/><strong>🎯 KPI Dashboard</strong><br/>شاخص‌های کلیدی عملکرد
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="./assets/projects/CONCLUSION.png" width="100%" alt="Conclusion"/>
+<br/><strong>💡 Conclusion</strong><br/>جمع‌بندی و بینش‌های تحلیلی
+</td>
+<td width="50%" align="center">
+<strong>Business Intelligence</strong><br/>Turning Data into Better Decisions
 </td>
 </tr>
 </table>
+
 
 
 ## 🌱 Continuous Learning | یادگیری مستمر
