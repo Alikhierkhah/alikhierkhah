@@ -85,56 +85,56 @@ My industrial background helps me understand the operational context behind the 
   <img
     src="./assets/projects/PRESS IMOLA.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/PRESS SACMI.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/CAMOZZI.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/کتیا.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/PM.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/PARSTILETECH.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/5s.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 <p align="center">
   <img
     src="./assets/projects/PARSTILE.jpeg"
     alt="Professional Certificate"
-    width="100%"
+    width="30%"
   />
 </p>
 
