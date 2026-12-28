@@ -39,6 +39,7 @@ I am a Business Intelligence Developer with more than 20 years of professional e
 | Manufacturing Intelligence | هوشمندسازی و تحلیل تولید |
 | Business Performance Analysis | تحلیل عملکرد کسب‌وکار |
 
+
 ## 🛠️ Technical Skills | مهارت‌های فنی
 
 **Business Intelligence & Visualization**
@@ -53,6 +54,21 @@ I am a Business Intelligence Developer with more than 20 years of professional e
 - Tile & Ceramic Manufacturing
 - Production Processes · Process Optimization
 - Industrial Performance Analysis
+
+**Professional Training & Certification | آموزش تخصصی**
+
+<p align="center">
+  <img src="./ASSET/PROJECT/TEHRAN%20UNIVERS.webp"
+       alt="University of Tehran - Comprehensive Business Intelligence Course Certificate"
+       width="75%" />
+</p>
+
+<p align="center">
+  <strong>Comprehensive Business Intelligence Course</strong><br/>
+  University of Tehran · College of Engineering<br/>
+  160 Hours · September 2026
+</p>
+
 
 ## 🏭 Industrial Background | تجربه صنعتی
 
