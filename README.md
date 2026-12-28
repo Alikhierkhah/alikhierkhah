@@ -221,7 +221,7 @@ My industrial background helps me understand the operational context behind the 
 > ارزش واقعی داده زمانی نمایان می‌شود که به تصمیم‌گیری بهتر کمک کند.
 
 ## 📫 Connect | ارتباط
-
+https://www.linkedin.com/in/ali-kheirkhah-30b2999b
 - GitHub: [@Alikhierkhah](https://github.com/Alikhierkhah)
 
 ---
