@@ -79,6 +79,66 @@ I am a Business Intelligence Developer with more than 20 years of professional e
 
 My industrial background helps me understand the operational context behind the data. I value BI solutions that reflect real business processes and help managers make informed decisions.
 
+**Professional Training & Certifications**
+
+<p align="center">
+  <img
+    src="./assets/projects/PRESS IMOLA.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/PRESS SACMI.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/CAMOZZI.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/کتیا.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/PM.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/PARSTILETECH.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/5s.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img
+    src="./assets/projects/PARSTILE.jpeg"
+    alt="Professional Certificate"
+    width="100%"
+  />
+</p>
+
+
 تجربه صنعتی به من کمک می‌کند داده‌ها را در بستر واقعی فرآیندهای سازمان تحلیل کنم. از نگاه من، راهکار هوش تجاری زمانی ارزشمند است که با نیازهای واقعی کسب‌وکار هماهنگ باشد و به تصمیم‌گیری آگاهانه‌تر مدیران کمک کند.
 
 ## 📊 Featured BI Projects | نمونه‌کارهای هوش تجاری
