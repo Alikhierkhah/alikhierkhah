@@ -55,17 +55,19 @@ I am a Business Intelligence Developer with more than 20 years of professional e
 - Production Processes · Process Optimization
 - Industrial Performance Analysis
 
-**Professional Training & Certification | آموزش تخصصی**
+**Professional Training & Certification**
 
 <p align="center">
-  <img src="./ASSET/PROJECT/TEHRAN%20UNIVERS.webp"
-       alt="University of Tehran - Comprehensive Business Intelligence Course Certificate"
-       width="75%" />
+  <img
+    src="./assets/projects/TEHRAN%20UNIVERS.jpeg"
+    alt="University of Tehran - Comprehensive Business Intelligence Course Certificate"
+    width="75%"
+  />
 </p>
 
 <p align="center">
-  <strong>Comprehensive Business Intelligence Course</strong><br/>
-  University of Tehran · College of Engineering<br/>
+  <strong>Comprehensive Business Intelligence Course</strong><br>
+  University of Tehran – College of Engineering<br>
   160 Hours · September 2026
 </p>
 
