@@ -222,6 +222,7 @@ My industrial background helps me understand the operational context behind the 
 
 ## 📫 Connect | ارتباط
 https://www.linkedin.com/in/ali-kheirkhah-30b2999b
+https://t.me/En_ali1
 - GitHub: [@Alikhierkhah](https://github.com/Alikhierkhah)
 
 ---
