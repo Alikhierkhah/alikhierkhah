@@ -112,7 +112,7 @@ My industrial background helps me understand the operational context behind the 
 <tr>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/PM.jpeg" width="80%" alt="Project Management Certificate"/>
-<br/><strong>PROJECT MANAGEMENT</strong>
+<br/><strong>نگهداری و تعمییرات PM</strong>
 </td>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/PARSTILETECH.jpeg" width="80%" alt="Pars Tile Tech Certificate"/>
