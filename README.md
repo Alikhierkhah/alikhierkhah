@@ -90,22 +90,22 @@ My industrial background helps me understand the operational context behind the 
 <tr>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/PRESS%20IMOLA.jpeg" width="80%" alt="Press Imola Certificate"/>
-<br/><strong>PRESS IMOLA</strong>
+<br/><strong>1390دوره تخصصی پرس-یزد-ساکمی</strong>
 </td>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/PRESS%20SACMI.jpeg" width="80%" alt="Press SACMI Certificate"/>
-<br/><strong>PRESS SACMI</strong>
+<br/><strong>1394دوره تخصصی پرس-یزد-ساکمی</strong>
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/CAMOZZI.jpeg" width="80%" alt="Camozzi Certificate"/>
-<br/><strong>CAMOZZI</strong>
+<br/><strong>دوره تخصیصی سیستم های هیدرولیک</strong>
 </td>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/%DA%A9%D8%AA%DB%8C%D8%A7.jpeg" width="80%" alt="CATIA Certificate"/>
-<br/><strong>CATIA</strong>
+<br/><strong>دفتر فنی -کتیا</strong>
 </td>
 </tr>
 
@@ -116,18 +116,18 @@ My industrial background helps me understand the operational context behind the 
 </td>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/PARSTILETECH.jpeg" width="80%" alt="Pars Tile Tech Certificate"/>
-<br/><strong>PARS TILE TECH</strong>
+<br/><strong>دوره فنی</strong>
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/5s.jpeg" width="80%" alt="5S Certificate"/>
-<br/><strong>5S MANAGEMENT</strong>
+<br/><strong>5S مدیریت آراستگی</strong>
 </td>
 <td width="50%" align="center" valign="middle">
 <img src="./assets/projects/PARSTILE.jpeg" width="80%" alt="Pars Tile Certificate"/>
-<br/><strong>PARS TILE</strong>
+<br/><strong>فنی</strong>
 </td>
 </tr>
 </table>
