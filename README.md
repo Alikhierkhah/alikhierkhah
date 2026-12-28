@@ -61,7 +61,7 @@ I am a Business Intelligence Developer with more than 20 years of professional e
   <img
     src="./assets/projects/TEHRAN%20UNIVERS.jpeg"
     alt="University of Tehran - Comprehensive Business Intelligence Course Certificate"
-    width="75%"
+    width="30%"
   />
 </p>
 
