@@ -81,8 +81,6 @@ My industrial background helps me understand the operational context behind the 
 
 **Professional Training & Certifications**
 
-
-
 <p align="center">
   <em>Professional Training & Certifications</em><br/>
   گواهینامه‌ها و دوره‌های تخصصی حرفه‌ای
@@ -90,45 +88,45 @@ My industrial background helps me understand the operational context behind the 
 
 <table width="100%">
 <tr>
-<td width="500%" align="center" valign="middle">
-<img src="./assets/projects/PRESS%20IMOLA.jpeg" width="40%" alt="Press Imola Certificate"/>
+<td width="50%" align="center" valign="middle">
+<img src="./assets/projects/PRESS%20IMOLA.jpeg" width="80%" alt="Press Imola Certificate"/>
 <br/><strong>PRESS IMOLA</strong>
 </td>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/PRESS%20SACMI.jpeg" width="40%" alt="Press SACMI Certificate"/>
+<img src="./assets/projects/PRESS%20SACMI.jpeg" width="80%" alt="Press SACMI Certificate"/>
 <br/><strong>PRESS SACMI</strong>
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/CAMOZZI.jpeg" width="40%" alt="Camozzi Certificate"/>
+<img src="./assets/projects/CAMOZZI.jpeg" width="80%" alt="Camozzi Certificate"/>
 <br/><strong>CAMOZZI</strong>
 </td>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/%DA%A9%D8%AA%DB%8C%D8%A7.jpeg" width="40%" alt="CATIA Certificate"/>
+<img src="./assets/projects/%DA%A9%D8%AA%DB%8C%D8%A7.jpeg" width="80%" alt="CATIA Certificate"/>
 <br/><strong>CATIA</strong>
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/PM.jpeg" width="40%" alt="Project Management Certificate"/>
+<img src="./assets/projects/PM.jpeg" width="80%" alt="Project Management Certificate"/>
 <br/><strong>PROJECT MANAGEMENT</strong>
 </td>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/PARSTILETECH.jpeg" width="40%" alt="Pars Tile Tech Certificate"/>
+<img src="./assets/projects/PARSTILETECH.jpeg" width="80%" alt="Pars Tile Tech Certificate"/>
 <br/><strong>PARS TILE TECH</strong>
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/5s.jpeg" width="40%" alt="5S Certificate"/>
+<img src="./assets/projects/5s.jpeg" width="80%" alt="5S Certificate"/>
 <br/><strong>5S MANAGEMENT</strong>
 </td>
 <td width="50%" align="center" valign="middle">
-<img src="./assets/projects/PARSTILE.jpeg" width="40%" alt="Pars Tile Certificate"/>
+<img src="./assets/projects/PARSTILE.jpeg" width="80%" alt="Pars Tile Certificate"/>
 <br/><strong>PARS TILE</strong>
 </td>
 </tr>
